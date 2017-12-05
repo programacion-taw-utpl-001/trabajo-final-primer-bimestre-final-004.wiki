@@ -54,11 +54,35 @@ Una vez dentro podemos instalar los Scripts necesarios para el uso del presente 
 
 ### Carga de información:
 
+![Importación_Infromación](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24581357_1531649613596455_1908777287_n.png?oh=be6ccb94da71c7e61a2073ddd0fa3cb2&oe=5A289A41)
+
+>57738 rows × 42 columns
+
+Con la libreria de panda cargamos el archivo en este caso un .csv para su importacion y posterior ejecución, elaboración y desarrollo del presente proyecto. 
+
 ### Visualización de información:
+
+![Visualiacion de un dataframe](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24898786_1531662730261810_784933277_n.png?oh=c3fe5b5836a0cba7f878c9d9af14f1a8&oe=5A2884A0)
+
+>57738 rows × 10 columns
+
+Cuando se trabajo con bases de datos el problema principal es el abarcar la totalidad de datos siendo estos un cantidad enorme y el requerimiento a procesar es especifico, surge la necesidad de depurar información para eso contamos con los dataframes.
 
 ### Generar graficos:
 
-###  Acciones adicionales:
+Para visualizar la información podemos recurir a la utilización de graficas como herramienta de analicis de información, trabajando a partir de la filtración de los datos.
+
+![Grafica1](https://scontent.fgye1-1.fna.fbcdn.net/v/t35.0-12/24197430_1559491067479834_1366831100_o.png?oh=bfe88fbb9f71333e5136cf85445a96e5&oe=5A289719)
+
+Este ejemplo de grádica es una generada a partir de una plantilla de la pagina de [Bokeh](https://bokeh.pydata.org/en/latest/docs/gallery.html) que proporsiona vario modelos.
+
+### Filtración de datos
+
+![Filtrar Datos](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24891891_1531685360259547_1370153964_n.png?oh=a9363b893a715ed62c45c43d2243bcaf&oe=5A28DCCE)
+
+> 149 rows × 42 columns
+
+La filtración de datos es una acción no extrictamente para trabajar con una base de datos, pero aporta con la rapida identificación de datos además de hacer la busqueda de estos más rapida e inclusive más presisa.
 
 #### Bibliografía
 * https://www.paradigmadigital.com/dev/jupyter-data-science-aplicada/
