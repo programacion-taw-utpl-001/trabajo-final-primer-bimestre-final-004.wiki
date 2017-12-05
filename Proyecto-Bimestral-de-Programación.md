@@ -43,7 +43,11 @@ Luego nos dirigimos hacia la carpeta Scripts que se encuentra dentro del directo
 Una vez dentro podemos instalar los Scripts necesarios para el uso del presente trabajo. Cada línea de comando debe ser ejecutada una vez terminada cada instalación de las librerias:
 
 > pip3 install jupyterhub
+
+
 > pip3 install pandas
+
+
 > pip3 install bokeh
 
 ## Generación de información
